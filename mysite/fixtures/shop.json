@@ -1,0 +1,817 @@
+[
+{
+  "model": "shopapp.profile",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "businka007"
+    ],
+    "fullName": "Бусинка",
+    "phone": "+56789",
+    "email": "example@mail.ru",
+    "avatar": "avatars/images_4.jpg"
+  }
+},
+{
+  "model": "shopapp.profile",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "b"
+    ],
+    "fullName": "Banana",
+    "phone": null,
+    "email": null,
+    "avatar": ""
+  }
+},
+{
+  "model": "shopapp.profile",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "senkuunluck"
+    ],
+    "fullName": "Александр",
+    "phone": "89828177964",
+    "email": "xmpl@gmail.com",
+    "avatar": ""
+  }
+},
+{
+  "model": "shopapp.profile",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "test2058"
+    ],
+    "fullName": "Banana",
+    "phone": "89828177963",
+    "email": "xm1pl@gmail.com",
+    "avatar": ""
+  }
+},
+{
+  "model": "shopapp.product",
+  "pk": 1,
+  "fields": {
+    "category": 2,
+    "price": "2999.00",
+    "count": 15,
+    "date": "2026-04-03",
+    "title": "Macbook Pro",
+    "description": "MacBook Pro 16\" с M5 Max",
+    "fullDescription": "MacBook Pro 16\" с M5 Max — это вершина линейки MacBook Pro и самый мощный ноутбук, который когда-либо создавала Apple. Большой дисплей, чип M5 Max с 40-ядерным GPU, до 128 ГБ унифицированной памяти с пропускной способностью 614 ГБ/с и 24 часа автономной работы формируют устройство, которое не знает профессиональных ограничений. Это выбор для тех, кто работает на переднем крае технологий — в VFX, AI-разработке, кино и архитектурном проектировании.",
+    "freeDelivery": true,
+    "specifications": null,
+    "rating": "4.30",
+    "tags": [
+      1
+    ]
+  }
+},
+{
+  "model": "shopapp.product",
+  "pk": 2,
+  "fields": {
+    "category": 3,
+    "price": "1000.00",
+    "count": 9,
+    "date": "2026-04-03",
+    "title": "Playstation5",
+    "description": "Игровая консоль Sony PlayStation 5 Pro",
+    "fullDescription": "Играйте в игры PS5 с самой впечатляющей графикой, когда-либо возможной на консоли PlayStation.\r\nС консолью PlayStation 5 Pro величайшие создатели игр в мире могут улучшить свои игры с помощью невероятных функций, таких как усовершенствованная трассировка лучей, сверхчеткое изображение для вашего телевизора 4K и игровой процесс с высокой частотой кадров. Достигните более высокой и стабильной частоты кадров для невероятно плавного игрового процесса благодаря поддержке дисплеев с частотой 60 Гц и 120 Гц.",
+    "freeDelivery": true,
+    "specifications": null,
+    "rating": "4.40",
+    "tags": [
+      1
+    ]
+  }
+},
+{
+  "model": "shopapp.product",
+  "pk": 3,
+  "fields": {
+    "category": 4,
+    "price": "5000.00",
+    "count": 3,
+    "date": "2026-04-05",
+    "title": "Пылесос",
+    "description": "Пылесос с контейнером для пыли Karcher VC 3 1.198-125.0",
+    "fullDescription": "Компактный циклонный пылесос без мешка для сбора пыли. Теперь можно забыть о покупке и замене фильтр мешков. Благодаря своим компактным размерам циклонный пылесос VC 3 можно использовать в небольших домах и квартирах. Широкий спектр насадок позволяет убираться тщательнее и не только на твердых полах или ковровых покрытиях.",
+    "freeDelivery": true,
+    "specifications": null,
+    "rating": "0.00",
+    "tags": [
+      2
+    ]
+  }
+},
+{
+  "model": "shopapp.product",
+  "pk": 4,
+  "fields": {
+    "category": 6,
+    "price": "3500.00",
+    "count": 100,
+    "date": "2026-04-09",
+    "title": "Смартфон Apple iPhone 17",
+    "description": "Смартфон Apple iPhone 17 256GB Black (без RuStore)",
+    "fullDescription": "Apple iPhone 17 256GB Black (без RuStore) — смартфон 2025 года с Apple Intelligence и высокопроизводительным шестиядерным процессором A19, поддерживающим автономность, быстродействие и ИИ-функции.",
+    "freeDelivery": true,
+    "specifications": null,
+    "rating": "5.00",
+    "tags": [
+      1,
+      2
+    ]
+  }
+},
+{
+  "model": "shopapp.product",
+  "pk": 5,
+  "fields": {
+    "category": 6,
+    "price": "2700.00",
+    "count": 100,
+    "date": "2026-04-09",
+    "title": "Смартфон Samsung Galaxy A56",
+    "description": "Samsung Galaxy A56 5G – современный смартфон",
+    "fullDescription": "Samsung Galaxy A56 5G – современный смартфон с большим экраном и поддержкой сетей пятого поколения. Он подойдёт тем, кто ценит насыщенное изображение, высокую скорость работы и разнообразные возможности съёмки.",
+    "freeDelivery": true,
+    "specifications": null,
+    "rating": "4.00",
+    "tags": [
+      1,
+      2
+    ]
+  }
+},
+{
+  "model": "shopapp.productimage",
+  "pk": 1,
+  "fields": {
+    "product": 1,
+    "image": "products/product_1/images/111339_sp818-mbp13touch-space-select-202005.png"
+  }
+},
+{
+  "model": "shopapp.productimage",
+  "pk": 2,
+  "fields": {
+    "product": 2,
+    "image": "products/product_2/images/71dfba739c9c11efb2cc3cecef20832b_9cc413a29c9d11efb2cc3cecef20832b.jpg"
+  }
+},
+{
+  "model": "shopapp.productimage",
+  "pk": 3,
+  "fields": {
+    "product": 3,
+    "image": "products/product_3/images/karcher_vc_3.jpg"
+  }
+},
+{
+  "model": "shopapp.productimage",
+  "pk": 4,
+  "fields": {
+    "product": 4,
+    "image": "products/product_4/images/iphone17.avif"
+  }
+},
+{
+  "model": "shopapp.productimage",
+  "pk": 5,
+  "fields": {
+    "product": 5,
+    "image": "products/product_5/images/9c9c49df-b3fc-4bec-86f9-464dc0d2fda8.webp"
+  }
+},
+{
+  "model": "shopapp.category",
+  "pk": 1,
+  "fields": {
+    "title": "Электроника",
+    "image": "categories/category_None/images/gadzhety-gl1.png",
+    "parent": null,
+    "tags": []
+  }
+},
+{
+  "model": "shopapp.category",
+  "pk": 2,
+  "fields": {
+    "title": "Ноутбуки",
+    "image": "categories/category_None/images/images_4.jpg",
+    "parent": 1,
+    "tags": [
+      2
+    ]
+  }
+},
+{
+  "model": "shopapp.category",
+  "pk": 3,
+  "fields": {
+    "title": "Игровые консоли",
+    "image": "categories/category_None/images/1660631866.jpg",
+    "parent": 1,
+    "tags": [
+      1,
+      2
+    ]
+  }
+},
+{
+  "model": "shopapp.category",
+  "pk": 4,
+  "fields": {
+    "title": "Лимитированные товары",
+    "image": "categories/category_None/images/bytovoj-tehnik.png",
+    "parent": null,
+    "tags": []
+  }
+},
+{
+  "model": "shopapp.category",
+  "pk": 5,
+  "fields": {
+    "title": "Смартфоны, планшеты и наушники",
+    "image": "categories/category_None/images/categories_smarphones.jpg",
+    "parent": null,
+    "tags": [
+      1,
+      2
+    ]
+  }
+},
+{
+  "model": "shopapp.category",
+  "pk": 6,
+  "fields": {
+    "title": "Смартфоны",
+    "image": "categories/category_None/images/iphone17.avif",
+    "parent": 5,
+    "tags": [
+      1,
+      2
+    ]
+  }
+},
+{
+  "model": "shopapp.tag",
+  "pk": 1,
+  "fields": {
+    "name": "Новинка"
+  }
+},
+{
+  "model": "shopapp.tag",
+  "pk": 2,
+  "fields": {
+    "name": "Популярное"
+  }
+},
+{
+  "model": "shopapp.review",
+  "pk": 1,
+  "fields": {
+    "product": 1,
+    "author": "Александр",
+    "email": "lektar4k7@gmail.com",
+    "text": "Моему жене понравилось!",
+    "rate": "5.00",
+    "date": "2026-04-03"
+  }
+},
+{
+  "model": "shopapp.review",
+  "pk": 2,
+  "fields": {
+    "product": 2,
+    "author": "Banana",
+    "email": "faceitsenka@gmail.com",
+    "text": "вау",
+    "rate": "3.00",
+    "date": "2026-04-05"
+  }
+},
+{
+  "model": "shopapp.review",
+  "pk": 3,
+  "fields": {
+    "product": 2,
+    "author": "Александр",
+    "email": "йцуйу",
+    "text": "йцуйу",
+    "rate": "3.00",
+    "date": "2026-04-05"
+  }
+},
+{
+  "model": "shopapp.review",
+  "pk": 4,
+  "fields": {
+    "product": 2,
+    "author": "Бусинка топ123",
+    "email": "faceitsenka@gmail.com",
+    "text": "test rating",
+    "rate": "5.00",
+    "date": "2026-04-05"
+  }
+},
+{
+  "model": "shopapp.review",
+  "pk": 5,
+  "fields": {
+    "product": 2,
+    "author": "Phone",
+    "email": "faceitsenka@gmail.com",
+    "text": "test3",
+    "rate": "5.00",
+    "date": "2026-04-05"
+  }
+},
+{
+  "model": "shopapp.review",
+  "pk": 6,
+  "fields": {
+    "product": 2,
+    "author": "Бусинка топ123",
+    "email": "faceitsenka@gmail.com",
+    "text": "tst12",
+    "rate": "5.00",
+    "date": "2026-04-05"
+  }
+},
+{
+  "model": "shopapp.review",
+  "pk": 7,
+  "fields": {
+    "product": 2,
+    "author": "Banana",
+    "email": "faceitsenka@gmail.com",
+    "text": "qweqe",
+    "rate": "5.00",
+    "date": "2026-04-05"
+  }
+},
+{
+  "model": "shopapp.review",
+  "pk": 8,
+  "fields": {
+    "product": 2,
+    "author": "Banana",
+    "email": "faceitsenka@gmail.com",
+    "text": "qweqe",
+    "rate": "5.00",
+    "date": "2026-04-05"
+  }
+},
+{
+  "model": "shopapp.review",
+  "pk": 9,
+  "fields": {
+    "product": 1,
+    "author": "Strawberry",
+    "email": "kristina2003627@gmail.com",
+    "text": "отзыв троечка, хочу испортитьь оценку до 4",
+    "rate": "3.00",
+    "date": "2026-04-05"
+  }
+},
+{
+  "model": "shopapp.review",
+  "pk": 10,
+  "fields": {
+    "product": 1,
+    "author": "Phone",
+    "email": "faceitsenka@gmail.com",
+    "text": "вау",
+    "rate": "5.00",
+    "date": "2026-04-05"
+  }
+},
+{
+  "model": "shopapp.saleproduct",
+  "pk": 1,
+  "fields": {
+    "product": 3,
+    "sale_price": "4000.00",
+    "date_from": "2026-04-01",
+    "date_to": "2026-04-30"
+  }
+},
+{
+  "model": "shopapp.basket",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "user"
+    ]
+  }
+},
+{
+  "model": "shopapp.basket",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "businka007"
+    ]
+  }
+},
+{
+  "model": "shopapp.basket",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "b"
+    ]
+  }
+},
+{
+  "model": "shopapp.basket",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "senkuunluck"
+    ]
+  }
+},
+{
+  "model": "shopapp.basket",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "test2058"
+    ]
+  }
+},
+{
+  "model": "shopapp.basketitem",
+  "pk": 20,
+  "fields": {
+    "basket": 2,
+    "product": 2,
+    "count": 2
+  }
+},
+{
+  "model": "shopapp.basketitem",
+  "pk": 21,
+  "fields": {
+    "basket": 2,
+    "product": 1,
+    "count": 2
+  }
+},
+{
+  "model": "shopapp.order",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "businka007"
+    ],
+    "created_at": "2026-04-08T17:03:35.469Z",
+    "payment_type": "online",
+    "status": "accepted",
+    "city": "",
+    "address": "",
+    "delivery_type": "free",
+    "total_cost": "15000.00"
+  }
+},
+{
+  "model": "shopapp.order",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "businka007"
+    ],
+    "created_at": "2026-04-08T17:07:07.491Z",
+    "payment_type": "online",
+    "status": "accepted",
+    "city": "",
+    "address": "",
+    "delivery_type": "free",
+    "total_cost": "11996.00"
+  }
+},
+{
+  "model": "shopapp.order",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "b"
+    ],
+    "created_at": "2026-04-08T17:13:03.137Z",
+    "payment_type": "online",
+    "status": "accepted",
+    "city": "",
+    "address": "",
+    "delivery_type": "free",
+    "total_cost": "14995.00"
+  }
+},
+{
+  "model": "shopapp.order",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "b"
+    ],
+    "created_at": "2026-04-08T17:20:08.572Z",
+    "payment_type": "online",
+    "status": "accepted",
+    "city": "",
+    "address": "",
+    "delivery_type": "free",
+    "total_cost": "20993.00"
+  }
+},
+{
+  "model": "shopapp.order",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "user"
+    ],
+    "created_at": "2026-04-08T17:26:13.535Z",
+    "payment_type": "online",
+    "status": "accepted",
+    "city": "",
+    "address": "",
+    "delivery_type": "free",
+    "total_cost": "20000.00"
+  }
+},
+{
+  "model": "shopapp.order",
+  "pk": 6,
+  "fields": {
+    "user": [
+      "senkuunluck"
+    ],
+    "created_at": "2026-04-08T17:34:42.006Z",
+    "payment_type": "online",
+    "status": "accepted",
+    "city": "Казань",
+    "address": "Право-Булачная ул., 51, Казань, Респ. Татарстан, 420111",
+    "delivery_type": "free",
+    "total_cost": "8997.00"
+  }
+},
+{
+  "model": "shopapp.order",
+  "pk": 7,
+  "fields": {
+    "user": [
+      "senkuunluck"
+    ],
+    "created_at": "2026-04-08T17:45:06.496Z",
+    "payment_type": "online",
+    "status": "accepted",
+    "city": "",
+    "address": "",
+    "delivery_type": "free",
+    "total_cost": "4000.00"
+  }
+},
+{
+  "model": "shopapp.order",
+  "pk": 8,
+  "fields": {
+    "user": [
+      "senkuunluck"
+    ],
+    "created_at": "2026-04-08T17:45:34.282Z",
+    "payment_type": "online",
+    "status": "paid",
+    "city": "Казань",
+    "address": "Право-Булачная ул., 51, Казань, Респ. Татарстан, 420111",
+    "delivery_type": "free",
+    "total_cost": "4000.00"
+  }
+},
+{
+  "model": "shopapp.order",
+  "pk": 9,
+  "fields": {
+    "user": [
+      "user"
+    ],
+    "created_at": "2026-04-08T17:57:58.289Z",
+    "payment_type": "online",
+    "status": "accepted",
+    "city": "",
+    "address": "",
+    "delivery_type": "free",
+    "total_cost": "4000.00"
+  }
+},
+{
+  "model": "shopapp.order",
+  "pk": 10,
+  "fields": {
+    "user": [
+      "test2058"
+    ],
+    "created_at": "2026-04-08T17:58:58.280Z",
+    "payment_type": "online",
+    "status": "accepted",
+    "city": "Казань",
+    "address": "Право-Булачная ул., 51, Казань, Респ. Татарстан, 420111",
+    "delivery_type": "free",
+    "total_cost": "4000.00"
+  }
+},
+{
+  "model": "shopapp.order",
+  "pk": 11,
+  "fields": {
+    "user": [
+      "test2058"
+    ],
+    "created_at": "2026-04-08T18:06:19.959Z",
+    "payment_type": "online",
+    "status": "accepted",
+    "city": "Казань",
+    "address": "Право-Булачная ул., 51, Казань, Респ. Татарстан, 420111",
+    "delivery_type": "free",
+    "total_cost": "14996.00"
+  }
+},
+{
+  "model": "shopapp.order",
+  "pk": 12,
+  "fields": {
+    "user": [
+      "businka007"
+    ],
+    "created_at": "2026-04-08T19:34:54.373Z",
+    "payment_type": "online",
+    "status": "accepted",
+    "city": "Казань",
+    "address": "Право-Булачная ул., 51, Казань, Респ. Татарстан, 420111",
+    "delivery_type": "free",
+    "total_cost": "14995.00"
+  }
+},
+{
+  "model": "shopapp.order",
+  "pk": 13,
+  "fields": {
+    "user": [
+      "businka007"
+    ],
+    "created_at": "2026-04-09T07:08:53.165Z",
+    "payment_type": "online",
+    "status": "paid",
+    "city": "Казань",
+    "address": "Право-Булачная ул., 51, Казань, Респ. Татарстан, 420111",
+    "delivery_type": "free",
+    "total_cost": "2000.00"
+  }
+},
+{
+  "model": "shopapp.orderproduct",
+  "pk": 1,
+  "fields": {
+    "order": 1,
+    "product": 3,
+    "count": 3,
+    "price": "5000.00"
+  }
+},
+{
+  "model": "shopapp.orderproduct",
+  "pk": 2,
+  "fields": {
+    "order": 2,
+    "product": 1,
+    "count": 4,
+    "price": "2999.00"
+  }
+},
+{
+  "model": "shopapp.orderproduct",
+  "pk": 3,
+  "fields": {
+    "order": 3,
+    "product": 1,
+    "count": 5,
+    "price": "2999.00"
+  }
+},
+{
+  "model": "shopapp.orderproduct",
+  "pk": 4,
+  "fields": {
+    "order": 4,
+    "product": 1,
+    "count": 7,
+    "price": "2999.00"
+  }
+},
+{
+  "model": "shopapp.orderproduct",
+  "pk": 5,
+  "fields": {
+    "order": 5,
+    "product": 3,
+    "count": 4,
+    "price": "5000.00"
+  }
+},
+{
+  "model": "shopapp.orderproduct",
+  "pk": 6,
+  "fields": {
+    "order": 6,
+    "product": 1,
+    "count": 3,
+    "price": "2999.00"
+  }
+},
+{
+  "model": "shopapp.orderproduct",
+  "pk": 7,
+  "fields": {
+    "order": 7,
+    "product": 2,
+    "count": 4,
+    "price": "1000.00"
+  }
+},
+{
+  "model": "shopapp.orderproduct",
+  "pk": 8,
+  "fields": {
+    "order": 8,
+    "product": 2,
+    "count": 4,
+    "price": "1000.00"
+  }
+},
+{
+  "model": "shopapp.orderproduct",
+  "pk": 9,
+  "fields": {
+    "order": 9,
+    "product": 2,
+    "count": 4,
+    "price": "1000.00"
+  }
+},
+{
+  "model": "shopapp.orderproduct",
+  "pk": 10,
+  "fields": {
+    "order": 10,
+    "product": 2,
+    "count": 4,
+    "price": "1000.00"
+  }
+},
+{
+  "model": "shopapp.orderproduct",
+  "pk": 11,
+  "fields": {
+    "order": 11,
+    "product": 1,
+    "count": 4,
+    "price": "2999.00"
+  }
+},
+{
+  "model": "shopapp.orderproduct",
+  "pk": 12,
+  "fields": {
+    "order": 11,
+    "product": 2,
+    "count": 3,
+    "price": "1000.00"
+  }
+},
+{
+  "model": "shopapp.orderproduct",
+  "pk": 13,
+  "fields": {
+    "order": 12,
+    "product": 1,
+    "count": 5,
+    "price": "2999.00"
+  }
+},
+{
+  "model": "shopapp.orderproduct",
+  "pk": 14,
+  "fields": {
+    "order": 13,
+    "product": 2,
+    "count": 2,
+    "price": "1000.00"
+  }
+}
+]

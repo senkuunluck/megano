@@ -1,15 +1,12 @@
-from itertools import product
-
 from django.db.models import Avg
 from rest_framework.decorators import action
 from rest_framework import viewsets
 from rest_framework.generics import get_object_or_404
-from rest_framework.mixins import ListModelMixin
 from rest_framework.response import Response
 from rest_framework.views import APIView
 from django.contrib.auth.models import User
 from .serializers import ProfileAvatarSerializer, ProfileSerializer, ProductsSerializer, ProductDetailSerializer, \
-    TagSerializer, CategorySerializer, SalesProductSerializer, BasketItemSerializer, ProductShortSerializer, \
+    TagSerializer, CategorySerializer, SalesProductSerializer, ProductShortSerializer, \
     OrderSerializer, OrderConfirmSerializer, PaymentSerializer
 from .models import Profile, Product, Review, Tag, Category, SaleProduct, Basket, BasketItem, Order, OrderProduct
 from rest_framework.permissions import IsAuthenticated
@@ -17,6 +14,7 @@ from django.contrib.auth import login, logout, authenticate
 from .pagination import CatalogPagination
 import json
 from django.db.models import Count
+
 
 class UserRegistrationView(APIView):
     def post(self, request):
@@ -165,7 +163,6 @@ class ProductCatalogView(viewsets.ModelViewSet):
         if tag_ids:
             queryset = queryset.distinct()
 
-        # print(self.request.query_params)
         return queryset
 
 
@@ -233,6 +230,7 @@ class ProductReviewView(APIView):
                 'login_url': '/api/sign-in/'
             }, status=401)
 
+
 class CategoryListView(APIView):
     def get(self, request):
         categories = Category.objects.prefetch_related('subcategories').all()
@@ -260,7 +258,6 @@ class SalesView(APIView):
 
         page = paginator.paginate_queryset(queryset, request)
         serializer = SalesProductSerializer(page, many=True, context={'request': request})
-        print(serializer.data)
         return paginator.get_paginated_response(serializer.data)
 
 
@@ -322,7 +319,6 @@ class BasketView(APIView):
         else:
             basket_item.save()
 
-        print(request)
         return self.get(request)
 
 
@@ -380,7 +376,8 @@ class OrdersView(APIView):
 
         basket.items.all().delete()
 
-        return Response({'orderId': order.id}, status=200)
+        return Response({"orderId": order.id}, status=200)
+
 
 class OrderView(APIView):
     permission_classes = [IsAuthenticated]
@@ -413,7 +410,7 @@ class OrderView(APIView):
 
         if serializer.is_valid():
             serializer.save()
-            return Response({'success': 'order confirmed'}, status=200)
+            return Response({"orderId": order.id}, status=200)
 
         return Response(serializer.errors, status=400)
 
